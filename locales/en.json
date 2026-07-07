@@ -1,0 +1,23 @@
+{
+    "settings_title": "Settings",
+    "ip_address": "IP Address:",
+    "login": "Login:",
+    "password": "Password:",
+    "channel": "Channel:",
+    "theme": "Theme:",
+    "output_camera": "Output Camera:",
+    "btn_off_virtual": "Stop Virtual Camera",
+    "btn_on_virtual": "Start Virtual Camera",
+    "driver_not_found": "Driver not found (click to retry)",
+    "err_driver_not_found": "Error: Virtual camera driver not found",
+    "btn_off_preview": "Disable Preview",
+    "btn_on_preview": "Enable Preview",
+    "btn_reconnect": "Reconnect Camera",
+    "btn_settings": "Settings",
+    "status_reconnect": "Reconnecting...",
+    "status_connected": "Connected",
+    "status_connecting": "Connecting...",
+    "group_camera": "IP Camera",
+    "group_app": "Application",
+    "language": "Language:"
+}

@@ -1,0 +1,23 @@
+{
+    "settings_title": "Настройки",
+    "ip_address": "IP адрес:",
+    "login": "Логин:",
+    "password": "Пароль:",
+    "channel": "Канал:",
+    "theme": "Тема:",
+    "output_camera": "Вывод:",
+    "btn_off_virtual": "Выключить вирт. камеру",
+    "btn_on_virtual": "Включить вирт. камеру",
+    "driver_not_found": "Драйвер не найден (нажмите для повтора)",
+    "err_driver_not_found": "Ошибка: Драйвер вирт. камеры не найден",
+    "btn_off_preview": "Отключить предпросмотр",
+    "btn_on_preview": "Включить предпросмотр",
+    "btn_reconnect": "Переподключить камеру",
+    "btn_settings": "Настройки",
+    "status_reconnect": "Переподключение...",
+    "status_connected": "Подключено",
+    "status_connecting": "Соединение...",
+    "group_camera": "IP Камера",
+    "group_app": "Приложение",
+    "language": "Язык:"
+}
